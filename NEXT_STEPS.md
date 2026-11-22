@@ -2,6 +2,25 @@
 
 *Written 2026-11-04. Results so far are in the doc "Green ViT: Complete Results Record" and in `RESULTS.md`.*
 
+## Night 2 (started 2026-11-06 22:35, queue `scripts/night2_queue.sh`, log `outputs/results/night2_queue.log`)
+
+| Step | Work | Why it matters | Output |
+|---|---|---|---|
+| 1 | Dedicated `6r50` backbone, same recipe and seed as the shared one | Fair shared-vs-dedicated test on the schedule the best design uses | `outputs/results/extra_models/d6r50/`, `probs_d6r50.npz` |
+| 2 | Shared backbone, seed 1 | Shows whether the result depends on one lucky backbone | `extra_models/shared_s1/`, `probs_shared_s1.npz` |
+| 3 | Measured ablation on the shared backbone: B0, merge only (`6r50`), exits only (`none g6@0.05 L8@0.12`), both | Measures merging's added value instead of predicting it | `real_energy/ablation/` |
+| 4 | Selection on every model, test reported after designs are fixed | Seeds, dedicated `6r50`, exit-only, all under the same rule | `certified_v2/` |
+| 5 | Figures | Visual record | `figures/` |
+| 6 | Shared seed 2, only if time allows, then selection again | A third backbone seed | `certified_v3/` |
+
+**Status, 2026-11-07 02:46: all steps done** (the third seed ran too). Results are written up in `RESULTS_COMPARISON.md`, sections 5–8:
+- **3 backbone seeds:** 33.8% predicted saved at GPU batch 32, −0.10 points on average, 9 of 9 within the limit. Merging adds +8 to +11 points on every seed.
+- **Dedicated `6r50`:** 96.75% validation against 96.82% shared. Selection gives the same result on both (34.8% vs 34.2%), so shared training matches dedicated training rather than beating it.
+- **Measured ablation, GPU batch 32:** merge only 25.0%, exits only 28.2%, both 34.7%.
+- **Ablation problems:** the first attempt (23:51) was stopped because apps were open, and its data is kept in `real_energy/ablation_aborted_apps_open/`. The rerun is GPU-only because RAPL had become root-only. GPU batch 1 was unstable under thermal slowdown.
+
+New runs log loss every 20 steps (`steps.csv`), so they have step-level training curves. Earlier runs logged loss per epoch only. Figures are rebuilt with `.venv/bin/python scripts/make_figures.py`, and `figures/README.md` lists each one with its source file.
+
 ## Live status (6-hour run, started 2026-11-04 22:57)
 
 | Block | Work | Status | Result |
@@ -63,7 +82,7 @@ Each resplit selects on 20,000 images and reports on 5,000. "Over the limit" is 
 
 | Rule | Mean predicted saved | SD | Over the limit | Found a design |
 |---|---|---|---|---|
-| Naive | 40.1% | 1.8 | 42% | 100% |
+| Naive | 40.0% | 1.8 | 42% | 100% |
 | z margin | 36.0% | 0.5 | 0% (14% on the 5,000 report images) | 100% |
 | Pareto test, exact bound | 24.4% | 7.9 | 0% (2% on the 5,000 report images) | 94% |
 

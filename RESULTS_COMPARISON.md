@@ -1,8 +1,8 @@
 # Green ViT: Results Comparison
 
-*Results as of 5 November 2026.*
+*Results as of 7 November 2026.*
 
-The new method used **about 35% less measured energy at batch 32** than the fine-tuned ViT-Tiny baseline (B0), and lost **0.24 points of test accuracy** against B0's 96.70%. These results come from one trained backbone on CIFAR-10, so they are a proof of concept.
+The new method used **about 35% less measured energy at batch 32** than the fine-tuned ViT-Tiny baseline (B0), and lost **0.24 points of test accuracy** against B0's 96.70%. Three independently trained backbones gave the same picture (32–35% predicted saved, all within the 0.5-point limit on test). All results are on CIFAR-10 with one model size, so they are a proof of concept.
 
 ## 1. The method
 
@@ -77,26 +77,69 @@ Each split selects on 20,000 images. "Over the limit" is checked against all 25,
 
 | Selection rule | Mean energy saved (predicted) | SD (points) | Over the limit | Found a design |
 |---|---|---|---|---|
-| No guarantee (naive) | 40.1% | 1.8 | 42% (42%) | 100% |
+| No guarantee (naive) | 40.0% | 1.8 | 42% (42%) | 100% |
 | Approximate bound (z margin) | 36.0% | 0.5 | 0% (14%) | 100% |
 | **Pareto test, exact bound (ours)** | **24.4%** | 7.9 | **0% (2%)** | 94% |
 
 The 34.0% in the main run is above this average, so predicted savings under the exact rule are best stated as **about 24–34%**. The rule is safe but varies, because one early failed test ends the search.
 
-## 5. Model and technique comparisons
+## 5. Robustness and ablation
+
+### Three backbone seeds
+
+Each seed is a separate fine-tuning run of the shared backbone. Savings are predicted, scored on the test set, at the 0.5-point limit with the exact bound, as the mean of 3 exit-head seeds.
+
+| Backbone seed | Validation, no merging | GPU batch 32 saved | CPU batch 32 saved | CPU batch 1 saved | Test accuracy change (points) | Within limit |
+|---|---|---|---|---|---|---|
+| 0 | 96.88% | 34.2% | 34.5% | 31.2% | −0.23 | 3 of 3 |
+| 1 | 96.83% | 35.0% | 35.3% | 33.1% | −0.11 | 3 of 3 |
+| 2 | 96.55% | 32.2% | 32.5% | 29.2% | +0.04 | 3 of 3 |
+| **Mean** | 96.75% | **33.8%** | **34.1%** | **31.2%** | **−0.10** | **9 of 9** |
+
+### Merging's contribution, on every seed (predicted)
+
+| Backbone seed | Exits only, GPU batch 32 | Merging + exits, GPU batch 32 | Added by merging (points) |
+|---|---|---|---|
+| 0 | 25.2% | 34.2% | +9.0 |
+| 1 | 23.7% | 35.0% | +11.3 |
+| 2 | 24.0% | 32.2% | +8.1 |
+
+### Measured ablation (shared backbone, seed 0, GPU)
+
+All four models were measured in one session, in random order, with 6 paired repeats on 1,000 unused images, in float32. Values are percent saved against B0 with 95% confidence interval half-widths.
+
+| Design | GPU batch 32 | GPU batch 1 | Accuracy on these 1,000 images (B0: 96.6%) |
+|---|---|---|---|
+| Merge only (`6r50`, no exits) | 25.0 ± 0.4 | −6.5 ± 6.3 | 96.9% |
+| Exits only (`none g6@0.05 L8@0.12`) | 28.2 ± 0.4 | 13.4 ± 3.6 | 96.8% |
+| **Merge + exits (`6r50 g8@0.05 L10@0.12`)** | **34.7 ± 0.4** | 5.7 ± 3.5 | 96.5% |
+| Merge + exits (`6r50 g6@0.03 L8@0.05`) | 35.5 ± 0.4 | 8.4 ± 5.0 | 96.7% |
+
+At GPU batch 32, combining the two gives **6.5 more points than exits alone** (measured), against the 9 points predicted. At GPU batch 1, merging costs energy rather than saving it, so exits alone are the better choice there. This session's GPU batch 1 readings also disagree with the first session's (26–31% saved then). The GPU ran under thermal slowdown at up to 86 °C, so GPU batch 1 figures are not reliable. The CPU energy meter was not readable in this session, so the ablation has no CPU figures.
+
+## 6. Model and technique comparisons
 
 ### Shared training against dedicated training
 
-Shared training gave six usable schedules from one run of about 1 hour 43 minutes. On the two schedules with a dedicated model, the gaps can't be told apart from zero (standard error about 0.27 points on 4,000 validation images).
+Shared training gave six usable schedules from one training run. On the three schedules with a dedicated model, the gaps can't be told apart from zero (standard error about 0.27 points on 4,000 validation images).
 
 | Schedule | Shared model, validation | Dedicated model, validation | Gap (points) |
 |---|---|---|---|
 | No merging | 96.88% | 96.98% | −0.10 |
 | `6r50_8r25` | 96.62% | 96.70% | −0.08 |
-| `6r50` | 96.82% | Not trained | |
+| `6r50` | 96.82% | 96.75% | +0.07 |
 | `8r50` | 96.52% | Not trained | |
 | `4r25_8r25` | 96.22% | Not trained | |
 | `4r50` | 96.22% | Not trained | |
+
+On the schedule the best design uses (`6r50`), selection on the shared and the dedicated backbone gives the same result. Savings are predicted, on test, as the mean of 3 exit-head seeds:
+
+| Backbone, `6r50` designs only | GPU batch 32 saved | CPU batch 32 saved | CPU batch 1 saved | Test accuracy change (points) |
+|---|---|---|---|---|
+| Shared | 34.2% | 34.5% | 31.2% | −0.23 |
+| Dedicated `6r50` | 34.8% | 35.8% | 33.2% | −0.18 to −0.24 |
+
+So shared training does not beat dedicated training. It matches it, while one model serves all six schedules.
 
 ### Model and schedule options, under the same selection
 
@@ -110,7 +153,7 @@ Savings are predicted at the 0.5-point limit, with the exact bound unless stated
 | Dedicated `6r50_8r25`, exact bound | None passed | None passed | None passed | |
 | Dedicated `6r50_8r25`, approximate bound | 36.2% | 37.1% | 33.3% | −0.29 |
 
-Adding merging raised predicted savings by about 8–9 points at batch 32 and about 2 points on CPU batch 1. The dedicated `6r50_8r25` result doesn't show shared training is better, because the shared model's best design uses a different schedule (`6r50`).
+Adding merging raised predicted savings by about 8–9 points at batch 32 and about 2 points on CPU batch 1. The dedicated `6r50_8r25` result doesn't show shared training is better. The fair test is on `6r50`, shown above, and there the two match.
 
 ### Exit head type
 
@@ -132,16 +175,16 @@ These figures use the dedicated merged model on validation data, with savings pr
 
 The GPU batch 1 gap arises because the GPU cost table used float16, while the real runs used float32.
 
-## 6. What worked and what did not
+## 7. What worked and what did not
 
 | Idea | Result | Outcome |
 |---|---|---|
 | Fine-tuning with merging on | B0 rose from 92.03% to 96.70%, and merging's accuracy gap fell from 0.88 to about 0.28 points | **Worked** |
-| Shared training across schedules | Within about 0.1 points of dedicated models on the two schedules compared | **Worked** |
+| Shared training across schedules | Matches dedicated models on all three schedules compared, including `6r50` | **Worked** (equal, not better) |
 | Patch-average exit heads | Block 4 rose from 69% to 80%, and block 6 from 80% to 87.5% | **Worked** |
 | Selection with an exact bound | 0% over the limit, against 42% with no guarantee | **Worked**, at a cost in savings |
-| Merging at batch 32 and above | Raised predicted savings by about 8–9 points | **Worked** (not measured directly) |
-| Merging at batch 1 | Added about 2 predicted points | Little benefit |
+| Merging at batch 32 | +6.5 points measured on GPU; +8 to +11 predicted on all 3 seeds | **Worked** |
+| Merging at batch 1 | About +2 predicted on CPU; costs energy on GPU in the measured ablation | Did not help |
 | Per-device design selection | Using another device's design cost at most 1.6 predicted points | Little benefit |
 | Ordering designs by energy, not MACs | 34.0% against 33.4% predicted | Little benefit |
 | Confidence-guided merging | Added about 0–4 points of savings | Did not work |
@@ -150,19 +193,19 @@ The GPU batch 1 gap arises because the GPU cost table used float16, while the re
 | Joint training of backbone and exits | Exit heads improved, but the final head fell to 96.08%, with no net gain | Did not work |
 | Learned exit gate | AUROC 0.835 against 0.834 for entropy at block 4 | Did not work |
 
-## 7. Limits of the evidence
+## 8. Limits of the evidence
 
-- **One backbone seed on one dataset.** Three exit-head seeds gave similar results (34–35% predicted, −0.20 to −0.24 on test), but this doesn't capture variation between backbones.
+- **One dataset and one model size.** Three backbone seeds agree, but all on CIFAR-10 with ViT-Tiny. Energy was measured on seed 0 only.
 - **Guarantee scope.** It covers accuracy on images drawn like the selection data, at 90% confidence per selection. It doesn't cover energy or data shift.
-- **Shared against dedicated.** The best schedule, `6r50`, has no dedicated model for comparison.
-- **Merging's added benefit is predicted.** No exit-only design was measured in this run.
+- **Ablation is GPU-only.** CPU energy was not readable in the ablation session, and GPU batch 1 readings were unstable under thermal slowdown.
+- **Exact rule reliability.** Over 50 resplits, the exact rule found a design in 94% of splits for seeds 0 and 2, and 80% for seed 1. With `6r50` designs only, it found one in 48–58%.
 - **Measurement conditions.** Other applications were open during the energy runs, though run order was randomized within each repeat. All GPU runs reported the software thermal slowdown flag, at 70–75 °C. GPU figures exclude CPU energy of about 0.14 J per image.
 - **Test set use.** Designs were locked before this test report, but earlier pilots also read the test set.
 - **Novelty.** The literature check isn't finished.
 
 ### Still to test
 
-1. At least 3 backbone seeds of the shared model.
-2. A dedicated `6r50` model, for a fair comparison with shared training.
-3. A measured exit-only design.
-4. A harder dataset, such as CIFAR-100 or Tiny-ImageNet.
+1. A harder dataset, such as CIFAR-100 or Tiny-ImageNet.
+2. CPU energy for the ablation, and GPU batch 1 under controlled temperature.
+3. Comparison with published methods at matched accuracy.
+4. A larger model, such as ViT-Small.

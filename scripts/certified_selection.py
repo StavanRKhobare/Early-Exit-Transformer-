@@ -12,7 +12,7 @@
 # z rules rest on a normal approximation. Naive has no guarantee.
 import os, sys, json, math, time, numpy as np, pandas as pd
 from statistics import NormalDist
-ROOT=os.path.abspath("outputs");IN=ROOT+"/results/shared_backbone/";OUT=ROOT+"/results/certified/";os.makedirs(OUT,exist_ok=True)
+ROOT=os.path.abspath("outputs");IN=ROOT+"/results/shared_backbone/";OUT=ROOT+"/results/"+os.environ.get("GV_CERT_OUT","certified")+"/";os.makedirs(OUT,exist_ok=True)
 REPORT="--report-test" in sys.argv;REPEATS=int(sys.argv[sys.argv.index("--repeats")+1]) if "--repeats" in sys.argv else 100
 pd.set_option("display.width",220,"display.max_rows",500,"display.max_columns",40)
 def log(*a):
@@ -21,11 +21,15 @@ ALL={"none":{}, "8r50":{8:.5}, "6r50":{6:.5}, "6r50_8r25":{6:.5,8:.25}, "4r25_8r
 pname=lambda M,l:"_".join(f"{k}r{int(v*100)}" for k,v in sorted(M.items()) if k<l) or "none"
 PAIRS=[(4,6),(4,8),(4,10),(6,8),(6,10),(8,10)];SINGLES=[4,6,8,10]
 TAU=[.005,.01,.02,.03,.05,.08,.12,.16,.2,.25,.3,.4]
-SOURCES={"shared":list(ALL),"merged":["6r50_8r25"],"b0":["none"]}
-FAMILIES={"shared":("shared",list(ALL)),"shared_fixed":("shared",["6r50_8r25"]),"shared_nomerge":("shared",["none"]),"merged":("merged",["6r50_8r25"]),"b0":("b0",["none"])}
+SOURCES={"shared":list(ALL),"merged":["6r50_8r25"],"b0":["none"],"d6r50":["6r50"],"shared_s1":list(ALL),"shared_s2":list(ALL)}   # last two only if their probabilities exist
+FAMILIES={"shared":("shared",list(ALL)),"shared_fixed":("shared",["6r50_8r25"]),"shared_nomerge":("shared",["none"]),"merged":("merged",["6r50_8r25"]),"b0":("b0",["none"]),
+         "d6r50":("d6r50",["6r50"]),"shared_6r50":("shared",["6r50"]),"shared_s1":("shared_s1",list(ALL)),"shared_s1_nomerge":("shared_s1",["none"]),
+         "shared_s2":("shared_s2",list(ALL)),"shared_s2_nomerge":("shared_s2",["none"])}
+# GV_FAMILIES="a,b,c" keeps only those families (memory). b0 probabilities are always loaded, as the reference.
+if os.environ.get("GV_FAMILIES"):FAMILIES={k:v for k,v in FAMILIES.items() if k in os.environ["GV_FAMILIES"].split(",")}
 REG=[("cuda_laptop",32),("cpu_laptop",32),("cpu_laptop",1),("cuda_laptop",1)]
 L=np.load(IN+"labels.npz");Y={s:L[s] for s in("val","test","unused")}
-PR={m:dict(np.load(IN+f"probs_{m}.npz")) for m in SOURCES if os.path.exists(IN+f"probs_{m}.npz")}
+PR={m:dict(np.load(IN+f"probs_{m}.npz")) for m in SOURCES if os.path.exists(IN+f"probs_{m}.npz") and (m=="b0" or m in {v[0] for v in FAMILIES.values()})}
 assert "b0" in PR or not REPORT
 H=lambda p:-(p*np.log(np.clip(p,1e-12,1))).sum(-1)/np.log(10)
 # ---------- baseline and final-head variant, chosen on validation

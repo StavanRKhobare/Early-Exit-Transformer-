@@ -17,6 +17,9 @@ def token_merge(t,ratio):
     return torch.cat([cls,u,b],1)
 ALL={"none":{}, "8r50":{8:.5}, "6r50":{6:.5}, "6r50_8r25":{6:.5,8:.25}, "4r25_8r25":{4:.25,8:.25}, "4r50":{4:.5}}
 MODELS={"shared":list(ALL),"b0":["none"],"merged":["6r50_8r25"]}
+# GV_MODELS="d6r50:6r50;shared_s1:all" runs only those checkpoints (ft_<name>.pt); head records then go to heads_extra.csv.
+EXTRA=os.environ.get("GV_MODELS","")
+if EXTRA:MODELS={n:(list(ALL) if v=="all" else v.split(",")) for n,v in (x.split(":") for x in EXTRA.split(";"))}
 EX=(4,6,8,10)
 pname=lambda M,l:"_".join(f"{k}r{int(v*100)}" for k,v in sorted(M.items()) if k<l) or "none"
 def walk(bb,t,start,names,out):
@@ -65,6 +68,6 @@ for name in MODELS:
             for s in PS:r[s].append(F.softmax(ls[s]/T,-1).numpy().astype(np.float32))
             rec.append(dict(model=name,slot=k,seed=seed,T=T,val=100*(ls["val"].argmax(-1)==DATA["val"][1]).float().mean().item()))
         for s in PS:P[f"{k}|{s}"]=np.stack(r[s])
-    np.savez(out,**P);pd.DataFrame(rec).to_csv(OUT+"heads.csv",index=False);log(name,"heads done, probabilities saved")
+    np.savez(out,**P);(pd.DataFrame(rec).to_csv(OUT+"heads_extra.csv",mode="a",header=not os.path.exists(OUT+"heads_extra.csv"),index=False) if EXTRA else pd.DataFrame(rec).to_csv(OUT+"heads.csv",index=False));EXTRA and rec.clear();log(name,"heads done, probabilities saved")
     for s in DATA:os.remove(FE+f"{name}_{s}.pt")
-np.savez(OUT+"labels.npz",**{s:DATA[s][1].numpy() for s in PS});log("BLOCK2 DONE")
+np.savez(OUT+"labels.npz",**{s:DATA[s][1].numpy() for s in PS});log("EXTRA MODELS DONE" if EXTRA else "BLOCK2 DONE")

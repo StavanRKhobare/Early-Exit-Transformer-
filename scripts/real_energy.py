@@ -5,10 +5,14 @@ import os, sys, re, json, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _load_notebook import notebook_source
 SMOKE_RUN="--smoke" in sys.argv
+def _arg(k,d=None):return sys.argv[sys.argv.index(k)+1] if k in sys.argv else d
+# --designs "a|b|c" measures a fixed list instead of pick_designs(); --minutes sets a deadline from now; --out a subfolder of real_energy/.
+DESIGNS_ARG=_arg("--designs");MINUTES=_arg("--minutes");SUB=_arg("--out","")
 os.environ.update(GV_AMP="0", GV_HW="laptopfp32", GV_CPU_REGIME="0", GV_STAGES="", MPLBACKEND="Agg")
 exec(compile(notebook_source(), "experiment.ipynb", "exec"))
-ROOT=os.path.abspath("outputs");CK=ROOT+"/scratch/ft_pilot/";KEEP=ROOT+"/scratch/ft_keep/";OUT=ROOT+"/results/real_energy/"+("smoke/" if SMOKE_RUN else "");os.makedirs(OUT,exist_ok=True)
+ROOT=os.path.abspath("outputs");CK=ROOT+"/scratch/ft_pilot/";KEEP=ROOT+"/scratch/ft_keep/";OUT=ROOT+"/results/real_energy/"+(SUB+"/" if SUB else "")+("smoke/" if SMOKE_RUN else "");os.makedirs(OUT,exist_ok=True)
 DEADLINE=time.mktime(time.strptime(time.strftime("%Y-%m-%d ")+"04:40","%Y-%m-%d %H:%M"))
+if MINUTES:DEADLINE=time.time()+60*float(MINUTES)
 if SMOKE_RUN:DEADLINE=time.time()+600
 WINDOW,N_IMG,REPS,COOL_C,COOL_MAX=(1.,40,1,200,1) if SMOKE_RUN else (15.,1000,6,70,240)
 REGIMES=[("cuda",32),("cpu",32),("cpu",1),("cuda",1)]
@@ -94,7 +98,7 @@ def fit(X,y):
         for i in range(0,n,128):
             b=p[i:i+128];l=F.cross_entropy(h(X[b]),y[b]);o.zero_grad(set_to_none=True);l.backward();o.step();s_.step()
     return h.eval()
-designs=pick_designs();log("designs",designs)
+designs=[(d.strip(),"fixed list") for d in DESIGNS_ARG.split("|")] if DESIGNS_ARG else pick_designs();log("designs",designs)
 assert designs,"Block 3 chose nothing to measure"
 Ft=features(sorted({parse(d)["sched"] for d,_ in designs}))
 PS=dict(np.load(ROOT+"/results/shared_backbone/probs_shared.npz"));hd={};variant=json.load(open(ROOT+"/results/certified/final_variant.json")).get("shared","fthead")
