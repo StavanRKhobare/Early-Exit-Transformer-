@@ -1,0 +1,10 @@
+# Packages for the holdout test (installed by run_holdout.bat / scripts/holdout_runner.py).
+# torch and torchvision are installed separately, together, from the PyTorch index (CPU build, or CUDA 12.6 build for the fine-tune).
+timm==1.0.31
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+gdown
+nvidia-ml-py

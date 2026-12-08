@@ -7,3 +7,6 @@ venv/
 *.pt
 .ipynb_checkpoints/
 external/
+logs/
+holdout_results.zip
+holdout_bundle.zip

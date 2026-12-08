@@ -27,9 +27,14 @@ from probes import fit, GT
 warnings.filterwarnings("ignore"); DRY = "--dry" in sys.argv; R = 224; NB = 2000; NBA = 1000; DELTA = 0.1; EPS = (0.01, 0.02)
 BUD = (0.40, 0.50, 0.60); FRONT = np.round(np.arange(0.25, 1.46, 0.05), 2)
 DEV = os.environ.get("HOLDOUT_DEV", "cuda"); PR.DEV = DEV                        # probe fitting device (cpu while the GPU is busy)
-OUT = os.path.join(C.OUT, "holdout_dry" if DRY else "holdout"); os.makedirs(OUT, exist_ok=True)
+# Execution only (see PREREG_ADDENDUM_EXECUTION.md; no effect on any number): HOLDOUT_OUTDIR names the output folder and
+# HOLDOUT_ONLY="ds:setting,..." restricts the settings, so a setting whose features appear later (the CIFAR-100 fine-tune)
+# can be read separately and merged with holdout_merge.py, which redoes Holm over the union. Every setting is seeded on its own.
+OUT = os.path.join(C.OUT, os.environ.get("HOLDOUT_OUTDIR") or ("holdout_dry" if DRY else "holdout")); os.makedirs(OUT, exist_ok=True)
 SETTINGS = [(d, "frozen") for d in ("flowers", "cifar100", "dtd", "woof")] + \
            [(d, "finetuned") for d in ("flowers", "dtd", "cifar100") if os.path.exists(os.path.join(C.CACHE, f"feats2_{d}_ft.npz"))]
+if os.environ.get("HOLDOUT_ONLY"):
+    SETTINGS = [s for s in SETTINGS if f"{s[0]}:{s[1]}" in os.environ["HOLDOUT_ONLY"].split(",")]
 G1 = np.r_[-1, np.linspace(0, 1, 151)]; G3 = np.r_[-1, np.linspace(0, 3, 151)]; GR1 = np.r_[-1, np.linspace(0, 1, 301)]; GR3 = np.r_[-1, np.linspace(0, 3, 301)]
 
 
