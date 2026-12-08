@@ -1,0 +1,101 @@
+2026-12-08 20:55:22 
+2026-12-08 20:55:22 Holdout runner started 2026-12-08T20:55:22 on Windows-11-10.0.26300-SP0
+2026-12-08 20:55:22 
+2026-12-08 20:55:22 ==============================================================================
+2026-12-08 20:55:22 STEP 1: check the repository
+2026-12-08 20:55:22 ==============================================================================
+2026-12-08 20:55:22 Repository root: <repo>
+2026-12-08 20:55:22 All required repository files are present.
+2026-12-08 20:55:22 
+2026-12-08 20:55:22 ==============================================================================
+2026-12-08 20:55:22 STEP 2: GitHub access (results are committed and pushed to main automatically)
+2026-12-08 20:55:22 ==============================================================================
+2026-12-08 20:55:23 git pull: Already up to date.
+2026-12-08 20:55:40 Checking that this machine may push to the repository (a browser login window may open once) ...
+2026-12-08 20:55:55 Push access FAILED: remote: Permission to StavanRKhobare/Early-Exit-Transformer-.git denied to suhasnayak67.
+fatal: unable to access 'https://github.com/StavanRKhobare/Early-Exit-Transformer-/': The requested URL returned error: 403
+2026-12-08 20:55:55 Ask Stavan to add your GitHub account as a collaborator (repository Settings -> Collaborators), accept the invitation,
+2026-12-08 20:55:55 then run this script again. Or continue now and upload holdout_results.zip to Drive at the end.
+2026-12-08 20:57:23 
+2026-12-08 20:57:23 Holdout runner started 2026-12-08T20:57:23 on Windows-11-10.0.26300-SP0
+2026-12-08 20:57:23 
+2026-12-08 20:57:23 ==============================================================================
+2026-12-08 20:57:23 STEP 1: check the repository
+2026-12-08 20:57:23 ==============================================================================
+2026-12-08 20:57:23 Repository root: <repo>
+2026-12-08 20:57:23 All required repository files are present.
+2026-12-08 20:57:23 
+2026-12-08 20:57:23 ==============================================================================
+2026-12-08 20:57:23 STEP 2: GitHub access (results are committed and pushed to main automatically)
+2026-12-08 20:57:23 ==============================================================================
+2026-12-08 20:57:24 git pull: Already up to date.
+2026-12-08 20:57:24 Checking that this machine may push to the repository (a browser login window may open once) ...
+2026-12-08 20:57:33 Push access FAILED: remote: Permission to StavanRKhobare/Early-Exit-Transformer-.git denied to suhasnayak67.
+fatal: unable to access 'https://github.com/StavanRKhobare/Early-Exit-Transformer-/': The requested URL returned error: 403
+2026-12-08 20:57:33 Ask Stavan to add your GitHub account as a collaborator (repository Settings -> Collaborators), accept the invitation,
+2026-12-08 20:57:33 then run this script again. Or continue now and upload holdout_results.zip to Drive at the end.
+2026-12-08 20:57:53 
+2026-12-08 20:57:53 Holdout runner started 2026-12-08T20:57:53 on Windows-11-10.0.26300-SP0
+2026-12-08 20:57:53 
+2026-12-08 20:57:53 ==============================================================================
+2026-12-08 20:57:53 STEP 1: check the repository
+2026-12-08 20:57:53 ==============================================================================
+2026-12-08 20:57:53 Repository root: <repo>
+2026-12-08 20:57:53 All required repository files are present.
+2026-12-08 20:57:53 
+2026-12-08 20:57:53 ==============================================================================
+2026-12-08 20:57:53 STEP 2: GitHub access (results are committed and pushed to main automatically)
+2026-12-08 20:57:53 ==============================================================================
+2026-12-08 20:57:54 git pull: Already up to date.
+2026-12-08 20:57:55 Checking that this machine may push to the repository (a browser login window may open once) ...
+2026-12-08 20:58:03 Push access OK.
+2026-12-08 20:58:03 
+2026-12-08 20:58:03 ==============================================================================
+2026-12-08 20:58:03 STEP 3: plan (fixed now, before any holdout result exists)
+2026-12-08 20:58:03 ==============================================================================
+2026-12-08 20:58:03 NVIDIA GPU: NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 610.74
+2026-12-08 20:58:03 The CIFAR-100 fine-tune will run automatically right after holdout part 1 (about 1.5-4 h; keep the laptop plugged in and awake).
+2026-12-08 20:58:03 Holdout part 1 (about 5 min) runs after the environment check, and its results are pushed straight away.
+2026-12-08 20:58:03 
+2026-12-08 20:58:03 From here on nothing may be changed: no thresholds, settings, code or data.
+2026-12-08 20:58:16   answer: RUN
+2026-12-08 20:58:16 
+2026-12-08 20:58:16 ==============================================================================
+2026-12-08 20:58:16 STEP 4: install Python packages (CUDA PyTorch + requirements_holdout.txt)
+2026-12-08 20:58:16 ==============================================================================
+2026-12-08 20:58:16   $ ~\.local\bin\uv.exe pip install -p <repo>\.venv\Scripts\python.exe --reinstall torch torchvision --index-url https://download.pytorch.org/whl/cu126
+2026-12-08 20:58:16   (output also saved to logs\install.log)
+2026-12-08 21:00:20   $ ~\.local\bin\uv.exe pip install -p <repo>\.venv\Scripts\python.exe -r requirements_holdout.txt
+2026-12-08 21:00:20   (output also saved to logs\install.log)
+2026-12-08 21:00:33   $ <repo>\.venv\Scripts\python.exe -c import torch, torchvision, timm, sklearn, scipy, pandas, gdown; print('torch', torch.__version__, 'torchvision', torchvision.__version__, 'timm', timm.__version__, 'cuda available', torch.cuda.is_available())
+2026-12-08 21:00:33   (output also saved to logs\install.log)
+2026-12-08 21:01:33   $ <repo>\.venv\Scripts\python.exe -c import torch, sys; sys.exit(0 if torch.cuda.is_available() else 1)
+2026-12-08 21:01:33   (output also saved to logs\install.log)
+2026-12-08 21:01:39 
+2026-12-08 21:01:39 ==============================================================================
+2026-12-08 21:01:39 STEP 5: download the data bundle from Google Drive (341 MB) and unpack it
+2026-12-08 21:01:39 ==============================================================================
+2026-12-08 21:01:40 Downloading holdout_bundle.zip from Google Drive (attempt 1/3) -> outputs\downloads\holdout_bundle.zip
+2026-12-08 21:01:55   checksum OK
+2026-12-08 21:01:55 Unpacking into <repo>\outputs
+2026-12-08 21:01:58 All 6 bundle files verified.
+2026-12-08 21:01:58 
+2026-12-08 21:01:58 ==============================================================================
+2026-12-08 21:01:58 STEP 6: environment check - dry run on calibration data only (never reads the holdout), about 5 min
+2026-12-08 21:01:58 ==============================================================================
+2026-12-08 21:01:58   $ <repo>\.venv\Scripts\python.exe -u scripts\lattice\holdout.py --dry
+2026-12-08 21:01:58   (output also saved to logs\dry_run.log)
+2026-12-08 21:04:14   $ <repo>\.venv\Scripts\python.exe -u scripts\lattice\compare_dry.py
+2026-12-08 21:04:14   (output also saved to logs\dry_compare.log)
+2026-12-08 21:04:16 PASS: this machine reproduces the reference dry run.
+2026-12-08 21:04:16 
+2026-12-08 21:04:16 ==============================================================================
+2026-12-08 21:04:16 STEP 7: HOLDOUT PART 1 - the single read of every setting available now
+2026-12-08 21:04:16 ==============================================================================
+2026-12-08 21:04:16   $ <repo>\.venv\Scripts\python.exe -u scripts\lattice\holdout.py
+2026-12-08 21:04:16   (output also saved to logs\holdout_run.log)
+2026-12-08 21:07:31 Finished in 3.3 min. Settings: [('flowers', 'frozen'), ('cifar100', 'frozen'), ('dtd', 'frozen'), ('woof', 'frozen'), ('flowers', 'finetuned'), ('dtd', 'finetuned')]
+2026-12-08 21:07:31 
+2026-12-08 21:07:31 ==============================================================================
+2026-12-08 21:07:31 STEP 8: push part 1 results
+2026-12-08 21:07:31 ==============================================================================

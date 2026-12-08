@@ -1,0 +1,9 @@
+
+===== 2026-12-08T21:01:58  <repo>\.venv\Scripts\python.exe -u scripts\lattice\holdout.py --dry
+flowers frozen
+cifar100 frozen
+dtd frozen
+woof frozen
+flowers finetuned
+dtd finetuned
+done 204 primary tests 124 secondary Holm tests

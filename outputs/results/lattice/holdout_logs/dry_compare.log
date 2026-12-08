@@ -1,0 +1,38 @@
+
+===== 2026-12-08T21:04:14  <repo>\.venv\Scripts\python.exe -u scripts\lattice\compare_dry.py
+primary.csv: new run has extra settings not in the reference (not compared, expected): [['dtd', 'finetuned']]
+primary.csv frozen    acc_fam     max |diff| 0.00e+00  ok
+primary.csv finetuned acc_fam     max |diff| 0.00e+00  ok
+primary.csv frozen    acc_base    max |diff| 0.00e+00  ok
+primary.csv finetuned acc_base    max |diff| 0.00e+00  ok
+primary.csv frozen    energy_fam  max |diff| 0.00e+00  ok
+primary.csv finetuned energy_fam  max |diff| 0.00e+00  ok
+primary.csv frozen    energy_base max |diff| 2.22e-16  ok
+primary.csv finetuned energy_base max |diff| 0.00e+00  ok
+primary.csv frozen    d           max |diff| 5.55e-17  ok
+primary.csv finetuned d           max |diff| 0.00e+00  ok
+risk.csv: new run has extra settings not in the reference (not compared, expected): [['dtd', 'finetuned']]
+risk.csv frozen    acc         max |diff| 0.00e+00  ok
+risk.csv finetuned acc         max |diff| 0.00e+00  ok
+risk.csv frozen    realised_risk_pct max |diff| 0.00e+00  ok
+risk.csv finetuned realised_risk_pct max |diff| 0.00e+00  ok
+risk.csv frozen    stop9_pct   max |diff| 0.00e+00  ok
+risk.csv finetuned stop9_pct   max |diff| 0.00e+00  ok
+risk.csv frozen    think_pct   max |diff| 0.00e+00  ok
+risk.csv finetuned think_pct   max |diff| 0.00e+00  ok
+risk.csv frozen    energy_GPU_b1 max |diff| 0.00e+00  ok
+risk.csv finetuned energy_GPU_b1 max |diff| 0.00e+00  ok
+risk.csv frozen    energy_CPU_b1 max |diff| 0.00e+00  ok
+risk.csv finetuned energy_CPU_b1 max |diff| 0.00e+00  ok
+info.csv: new run has extra settings not in the reference (not compared, expected): [['dtd', 'finetuned']]
+info.csv frozen    acc_exit9   max |diff| 0.00e+00  ok
+info.csv finetuned acc_exit9   max |diff| 0.00e+00  ok
+info.csv frozen    acc_exit12  max |diff| 0.00e+00  ok
+info.csv finetuned acc_exit12  max |diff| 0.00e+00  ok
+info.csv frozen    acc_round2  max |diff| 0.00e+00  ok
+info.csv finetuned acc_round2  max |diff| 0.00e+00  ok
+info.csv frozen    fixes       max |diff| 0.00e+00  ok
+info.csv finetuned fixes       max |diff| 0.00e+00  ok
+info.csv frozen    breaks      max |diff| 0.00e+00  ok
+info.csv finetuned breaks      max |diff| 0.00e+00  ok
+PASS: environment reproduces the reference dry run
