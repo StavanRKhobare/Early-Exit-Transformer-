@@ -99,3 +99,39 @@ fatal: unable to access 'https://github.com/StavanRKhobare/Early-Exit-Transforme
 2026-12-08 21:07:31 ==============================================================================
 2026-12-08 21:07:31 STEP 8: push part 1 results
 2026-12-08 21:07:31 ==============================================================================
+2026-12-08 21:07:31 Committing and pushing the results to GitHub (main) ...
+2026-12-08 21:07:37 Pushed to GitHub (main).
+2026-12-08 21:07:37 
+2026-12-08 21:07:37 ==============================================================================
+2026-12-08 21:07:37 STEP 9: CIFAR-100 fine-tune on the GPU (fixed recipe; nothing may be changed)
+2026-12-08 21:07:37 ==============================================================================
+2026-12-08 21:07:37 Downloading ThinkingViT checkpoint (354 MB) from Google Drive (attempt 1/3) -> data\weights\ThinkingViT_3_6_800epochs.pth.tar
+2026-12-08 21:07:54   checksum OK
+2026-12-08 21:07:54 Downloading CIFAR-100 (about 170 MB, attempt 1/3)
+2026-12-08 21:30:36 CIFAR-100 ready.
+2026-12-08 21:30:36 Timing test: 25 training steps (nothing is saved).
+2026-12-08 21:30:36   $ <repo>\.venv\Scripts\python.exe -u scripts\lattice\finetune.py cifar100 --epochs 10 --subset 10000 --time
+2026-12-08 21:30:36   (output also saved to logs\finetune_cifar100_console.log)
+2026-12-08 21:32:58   21:32:55 cifar100 TIMING 0.853 s/step -> 4.4 min/epoch, peak mem 1.48 GB, GPU 85 C
+2026-12-08 21:32:58   The full run is 10 epochs, plus cooling pauses whenever the GPU passes 90 C.
+2026-12-08 21:32:58 Starting the full fine-tune now. Keep the laptop plugged in and awake.
+2026-12-08 21:32:58   $ <repo>\.venv\Scripts\python.exe -u scripts\lattice\finetune.py cifar100 --epochs 10 --subset 10000
+2026-12-08 21:32:58   (output also saved to logs\finetune_cifar100_console.log)
+2026-12-08 22:21:55 Extracting fine-tuned features for the cal + holdout images (computes features only; evaluates nothing).
+2026-12-08 22:21:55   $ <repo>\.venv\Scripts\python.exe -u scripts\lattice\extract2.py cifar100 --ft --lens --evalonly
+2026-12-08 22:21:55   (output also saved to logs\extract_cifar100_ft.log)
+2026-12-08 22:24:01 Done: outputs\scratch\lattice\feats2_cifar100_ft.npz
+2026-12-08 22:24:01 
+2026-12-08 22:24:01 ==============================================================================
+2026-12-08 22:24:01 STEP 10: HOLDOUT PART 2 - the single read of cifar100:finetuned
+2026-12-08 22:24:01 ==============================================================================
+2026-12-08 22:24:01   $ <repo>\.venv\Scripts\python.exe -u scripts\lattice\holdout.py
+2026-12-08 22:24:01   (output also saved to logs\holdout_run.log)
+2026-12-08 22:26:05 Finished in 2.1 min. Settings: [('cifar100', 'finetuned')]
+2026-12-08 22:26:05 
+2026-12-08 22:26:05 ==============================================================================
+2026-12-08 22:26:05 STEP 11: merge the holdout parts (Holm over all tests) -> final results
+2026-12-08 22:26:05 ==============================================================================
+2026-12-08 22:26:05   $ <repo>\.venv\Scripts\python.exe -u scripts\lattice\holdout_merge.py holdout holdout_part1 holdout_part2
+2026-12-08 22:26:05   (output also saved to logs\holdout_run.log)
+2026-12-08 22:26:20 Final results: outputs\results\lattice\holdout  (settings: [('flowers', 'frozen'), ('cifar100', 'frozen'), ('dtd', 'frozen'), ('woof', 'frozen'), ('flowers', 'finetuned'), ('dtd', 'finetuned'), ('cifar100', 'finetuned')])

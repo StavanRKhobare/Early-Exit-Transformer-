@@ -1,0 +1,409 @@
+ds,setting,cost,batch,metric,family,acc,energy,stop9_pct,think_pct,cfg,cal_acc,cal_energy_units,budget
+cifar100,finetuned,GPU,1,energy to match always-round-2,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,1.0538168828592158,0.0,61.260000000000005,"{""a"": -1.0, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,1.0624689928611164,
+cifar100,finetuned,GPU,1,energy to match always-round-2,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.18,0.9728370484620406,18.54,55.1,"{""a"": 0.02666666666666667, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,0.9810171837132895,
+cifar100,finetuned,GPU,1,energy to match always-round-2,agreement rule (pre-registered lead),85.02,0.8856484856953961,7.359999999999999,44.98,"{""a"": 0.1, ""b"": 0.52, ""answer_exit"": 12}",84.24000000000001,0.898551084964758,
+cifar100,finetuned,GPU,1,energy to match always-round-2,"agreement rule, no exit-9 stop",85.08,0.8949326810061295,0.0,45.1,"{""a"": -1.0, ""b"": 0.52, ""answer_exit"": 12}",84.26,0.9053545407811463,
+cifar100,finetuned,GPU,1,energy to match always-round-2,agreement-first cascade (post-hoc),85.06,0.9318088291068946,20.62,51.160000000000004,"{""a"": 0.04, ""b"": 0.22, ""answer_exit"": 12}",84.24000000000001,0.9375647954693633,
+cifar100,finetuned,GPU,1,accuracy at budget 0.40,"ThinkingViT + depth exits (entropy, exit-9 stop)",78.66,0.3962350082377204,50.2,0.0,"{""a"": 0.17333333333333334, ""b"": 0.8733333333333334, ""answer_exit"": 12}",78.75999999999999,0.3995101314112922,
+cifar100,finetuned,GPU,1,accuracy at budget 0.40,agreement rule (pre-registered lead),78.06,0.39594871283643635,50.46000000000001,0.0,"{""a"": 0.8200000000000001, ""b"": 2.64, ""answer_exit"": 12}",78.60000000000001,0.39993482573123723,
+cifar100,finetuned,GPU,1,accuracy at budget 0.40,agreement-first cascade (post-hoc),77.96,0.3960368037291391,50.38,0.0,"{""a"": 0.34, ""b"": 2.88, ""answer_exit"": 12}",78.53999999999999,0.3998876489950825,
+cifar100,finetuned,GPU,1,accuracy at budget 0.50,"native ThinkingViT (entropy, exit 12 + round 2)",79.66,0.4902498995535905,0.0,3.94,"{""a"": -1.0, ""b"": 0.6666666666666667, ""answer_exit"": 12}",80.17999999999999,0.494575954554541,
+cifar100,finetuned,GPU,1,accuracy at budget 0.50,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.4,0.4979644161017233,37.46,8.92,"{""a"": 0.1, ""b"": 0.56, ""answer_exit"": 12}",80.78,0.4988783072662388,
+cifar100,finetuned,GPU,1,accuracy at budget 0.50,agreement rule (pre-registered lead),80.78,0.48720125596475916,39.019999999999996,8.0,"{""a"": 0.54, ""b"": 1.96, ""answer_exit"": 12}",80.96,0.49919915054991204,
+cifar100,finetuned,GPU,1,accuracy at budget 0.50,"agreement rule, no exit-9 stop",80.06,0.4975255375097344,0.0,4.68,"{""a"": -1.0, ""b"": 2.12, ""answer_exit"": 12}",80.24,0.4987053706918118,
+cifar100,finetuned,GPU,1,accuracy at budget 0.50,agreement-first cascade (post-hoc),80.46,0.49126752783320243,33.72,7.82,"{""a"": 0.12, ""b"": 2.52, ""answer_exit"": 12}",80.80000000000001,0.4978886429791303,
+cifar100,finetuned,GPU,1,accuracy at budget 0.60,"native ThinkingViT (entropy, exit 12 + round 2)",81.82000000000001,0.5950584138947972,0.0,14.6,"{""a"": -1.0, ""b"": 0.4733333333333334, ""answer_exit"": 12}",81.52000000000001,0.5989911911683885,
+cifar100,finetuned,GPU,1,accuracy at budget 0.60,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.48,0.5967293104233791,44.019999999999996,19.7,"{""a"": 0.14, ""b"": 0.4, ""answer_exit"": 12}",82.16,0.5986877671411144,
+cifar100,finetuned,GPU,1,accuracy at budget 0.60,agreement rule (pre-registered lead),82.32000000000001,0.5745655857386016,40.04,17.0,"{""a"": 0.56, ""b"": 1.6400000000000001, ""answer_exit"": 12}",82.38,0.5986024964545592,
+cifar100,finetuned,GPU,1,accuracy at budget 0.60,"agreement rule, no exit-9 stop",81.54,0.5750012497994819,0.0,12.559999999999999,"{""a"": -1.0, ""b"": 1.78, ""answer_exit"": 12}",81.56,0.5926987475306426,
+cifar100,finetuned,GPU,1,accuracy at budget 0.60,agreement-first cascade (post-hoc),82.8,0.5841879501214791,31.480000000000004,17.02,"{""a"": 0.1, ""b"": 2.32, ""answer_exit"": 12}",82.92,0.5974066957398091,
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",79.66,0.4902498995535905,0.0,3.94,,,,0.5
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",80.58,0.5413760041102768,0.0,9.139999999999999,,,,0.55
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",81.82000000000001,0.5950584138947972,0.0,14.6,,,,0.6
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",82.78,0.6524769620892293,0.0,20.44,,,,0.65
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",83.7,0.7024232334638382,0.0,25.52,,,,0.7
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.32,0.7441106725639053,0.0,29.759999999999998,,,,0.75
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.64,0.7981863600757849,0.0,35.260000000000005,,,,0.8
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.82,0.8536385196334213,0.0,40.9,,,,0.85
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.82,0.8536385196334213,0.0,40.9,,,,0.9
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.1,0.9464520632901747,0.0,50.339999999999996,,,,0.95
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.1,0.9464520632901747,0.0,50.339999999999996,,,,1.0
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.16,1.0034773337572478,0.0,56.14,,,,1.05
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,1.0538168828592158,0.0,61.260000000000005,,,,1.1
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1110387921899685,0.0,67.08,,,,1.15
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1110387921899685,0.0,67.08,,,,1.2
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1110387921899685,0.0,67.08,,,,1.25
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1110387921899685,0.0,67.08,,,,1.3
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1110387921899685,0.0,67.08,,,,1.35
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1110387921899685,0.0,67.08,,,,1.4
+cifar100,finetuned,GPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1110387921899685,0.0,67.08,,,,1.45
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",72.28,0.34833558533058195,93.7,0.0,,,,0.35
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",78.66,0.3962350082377204,50.2,0.0,,,,0.4
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",79.46,0.4435003551862935,41.92,3.88,,,,0.45
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.4,0.4979644161017233,37.46,8.92,,,,0.5
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",81.5,0.540912054746614,40.78,13.66,,,,0.55
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.48,0.5967293104233791,44.019999999999996,19.7,,,,0.6
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",83.26,0.6445170438431139,38.48,23.94,,,,0.65
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.04,0.6979456219910786,24.959999999999997,27.860000000000003,,,,0.7
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.44,0.7473019767746486,24.959999999999997,32.879999999999995,,,,0.75
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.68,0.8045238861054013,24.959999999999997,38.7,,,,0.8
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.8,0.8206385679740593,18.54,39.62,,,,0.85
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.08,0.897131085945409,18.54,47.4,,,,0.9
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.14,0.9392118027728354,18.54,51.68000000000001,,,,0.95
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.0,0.9708803647783109,24.959999999999997,55.620000000000005,,,,1.0
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0084286827880413,18.54,58.720000000000006,,,,1.05
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0084286827880413,18.54,58.720000000000006,,,,1.1
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0084286827880413,18.54,58.720000000000006,,,,1.15
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0084286827880413,18.54,58.720000000000006,,,,1.2
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0084286827880413,18.54,58.720000000000006,,,,1.25
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0084286827880413,18.54,58.720000000000006,,,,1.3
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0084286827880413,18.54,58.720000000000006,,,,1.35
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0084286827880413,18.54,58.720000000000006,,,,1.4
+cifar100,finetuned,GPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0084286827880413,18.54,58.720000000000006,,,,1.45
+cifar100,finetuned,GPU,1,reference,always round 2,85.16,1.4347063618065277,,,,,,
+cifar100,finetuned,GPU,1,reference,round 1 only,78.88,0.4515120434087168,,,,,,
+cifar100,finetuned,GPU,1,reference,PABEE-style cascade,79.96,0.5621151263089289,,,,,,
+cifar100,finetuned,GPU,32,energy to match always-round-2,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,0.9494865678705624,0.0,61.260000000000005,"{""a"": -1.0, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,0.9337429124178667,
+cifar100,finetuned,GPU,32,energy to match always-round-2,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.18,0.876297425430363,18.54,55.1,"{""a"": 0.02666666666666667, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,0.8570298947924097,
+cifar100,finetuned,GPU,32,energy to match always-round-2,agreement rule (pre-registered lead),85.02,0.7858059830047192,7.359999999999999,44.98,"{""a"": 0.1, ""b"": 0.52, ""answer_exit"": 12}",84.24000000000001,0.7687465663313212,
+cifar100,finetuned,GPU,32,energy to match always-round-2,"agreement rule, no exit-9 stop",85.08,0.7924398207936938,0.0,45.1,"{""a"": -1.0, ""b"": 0.52, ""answer_exit"": 12}",84.26,0.77351116506457,
+cifar100,finetuned,GPU,32,energy to match always-round-2,agreement-first cascade (post-hoc),85.06,0.8364662708953794,20.62,51.160000000000004,"{""a"": 0.04, ""b"": 0.22, ""answer_exit"": 12}",84.24000000000001,0.8134254935323851,
+cifar100,finetuned,GPU,32,accuracy at budget 0.40,"native ThinkingViT (entropy, exit 12 + round 2)",80.4,0.4112913389494185,0.0,8.32,"{""a"": -1.0, ""b"": 0.5733333333333334, ""answer_exit"": 12}",80.72,0.39569312750060137,
+cifar100,finetuned,GPU,32,accuracy at budget 0.40,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.94,0.41163132180893597,37.46,10.84,"{""a"": 0.1, ""b"": 0.52, ""answer_exit"": 12}",81.14,0.3992625312896862,
+cifar100,finetuned,GPU,32,accuracy at budget 0.40,agreement rule (pre-registered lead),81.12,0.4011346313505247,39.019999999999996,10.0,"{""a"": 0.54, ""b"": 1.8800000000000001, ""answer_exit"": 12}",81.14,0.3959584664183734,
+cifar100,finetuned,GPU,32,accuracy at budget 0.40,"agreement rule, no exit-9 stop",80.72,0.4079150645612436,0.0,8.02,"{""a"": -1.0, ""b"": 1.96, ""answer_exit"": 12}",80.80000000000001,0.39709691001808956,
+cifar100,finetuned,GPU,32,accuracy at budget 0.40,agreement-first cascade (post-hoc),81.44,0.4127229127866467,36.02,10.84,"{""a"": 0.14, ""b"": 2.44, ""answer_exit"": 12}",81.38,0.39801919513286366,
+cifar100,finetuned,GPU,32,accuracy at budget 0.50,"native ThinkingViT (entropy, exit 12 + round 2)",82.39999999999999,0.519961342475133,0.0,18.279999999999998,"{""a"": -1.0, ""b"": 0.43333333333333335, ""answer_exit"": 12}",81.94,0.4933562826458523,
+cifar100,finetuned,GPU,32,accuracy at budget 0.50,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.67999999999999,0.5171478916772668,37.46,20.66,"{""a"": 0.1, ""b"": 0.4, ""answer_exit"": 12}",82.54,0.48890407204929026,
+cifar100,finetuned,GPU,32,accuracy at budget 0.50,agreement rule (pre-registered lead),82.69999999999999,0.5040377259218277,39.019999999999996,19.52,"{""a"": 0.54, ""b"": 1.56, ""answer_exit"": 12}",82.74000000000001,0.49602810587931845,
+cifar100,finetuned,GPU,32,accuracy at budget 0.50,"agreement rule, no exit-9 stop",82.28,0.5035836327643125,0.0,16.74,"{""a"": -1.0, ""b"": 1.6600000000000001, ""answer_exit"": 12}",82.34,0.49556222660190513,
+cifar100,finetuned,GPU,32,accuracy at budget 0.50,agreement-first cascade (post-hoc),83.34,0.5156169541263669,20.62,19.32,"{""a"": 0.04, ""b"": 2.2800000000000002, ""answer_exit"": 12}",83.38,0.4975744270975387,
+cifar100,finetuned,GPU,32,accuracy at budget 0.60,"native ThinkingViT (entropy, exit 12 + round 2)",84.2,0.6283916443131604,0.0,28.720000000000002,"{""a"": -1.0, ""b"": 0.3466666666666667, ""answer_exit"": 12}",83.39999999999999,0.5958324064224912,
+cifar100,finetuned,GPU,32,accuracy at budget 0.60,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.34,0.6285746384296462,24.959999999999997,30.56,"{""a"": 0.04666666666666667, ""b"": 0.32666666666666666, ""answer_exit"": 12}",83.62,0.5970285878132543,
+cifar100,finetuned,GPU,32,accuracy at budget 0.60,agreement rule (pre-registered lead),83.88,0.6127059204056419,22.52,28.82,"{""a"": 0.3, ""b"": 0.9400000000000001, ""answer_exit"": 12}",83.84,0.5997753339189643,
+cifar100,finetuned,GPU,32,accuracy at budget 0.60,"agreement rule, no exit-9 stop",83.74000000000001,0.609784192342766,0.0,26.900000000000002,"{""a"": -1.0, ""b"": 1.24, ""answer_exit"": 12}",83.67999999999999,0.592022139589309,
+cifar100,finetuned,GPU,32,accuracy at budget 0.60,agreement-first cascade (post-hoc),83.84,0.607591462213457,14.56,27.74,"{""a"": 0.02, ""b"": 0.62, ""answer_exit"": 12}",83.8,0.5938061723486439,
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",79.54,0.34991131482864835,0.0,3.08,,,,0.35
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",80.4,0.4112913389494185,0.0,8.32,,,,0.4
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",81.42,0.4540890141978326,0.0,12.16,,,,0.45
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",82.39999999999999,0.519961342475133,0.0,18.279999999999998,,,,0.5
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",83.32000000000001,0.5750854940900013,0.0,23.54,,,,0.55
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.2,0.6283916443131604,0.0,28.720000000000002,,,,0.6
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.6,0.6847660236649213,0.0,34.28,,,,0.65
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.82,0.7378035292688013,0.0,39.58,,,,0.7
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.82,0.7509304057605225,0.0,40.9,,,,0.75
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.0,0.825809258518559,0.0,48.5,,,,0.8
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.1,0.8437981719517244,0.0,50.339999999999996,,,,0.85
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.16,0.9001458460672624,0.0,56.14,,,,0.9
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,0.9494865678705624,0.0,61.260000000000005,,,,0.95
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.0
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.05
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.1
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.15
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.2
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.25
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.3
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.35
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.4
+cifar100,finetuned,GPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0051764771992777,0.0,67.08,,,,1.45
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",74.96000000000001,0.24931114861571996,82.6,0.0,,,,0.25
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",79.25999999999999,0.29788605659729056,43.059999999999995,1.48,,,,0.3
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.02,0.3593952381694937,37.46,6.22,,,,0.35
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.94,0.41163132180893597,37.46,10.84,,,,0.4
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.12,0.4697190861607889,37.46,16.18,,,,0.45
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.67999999999999,0.5171478916772668,37.46,20.66,,,,0.5
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",83.62,0.5744566582256371,37.46,26.179999999999996,,,,0.55
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.34,0.6285746384296462,24.959999999999997,30.56,,,,0.6
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.6,0.6802789395484964,24.959999999999997,35.68,,,,0.65
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.8,0.7244429663991909,18.54,39.62,,,,0.7
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.84,0.7695465608067389,24.959999999999997,44.66,,,,0.75
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.08,0.8012631842150384,18.54,47.4,,,,0.8
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.14,0.8430880415446984,18.54,51.68000000000001,,,,0.85
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,0.9
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,0.95
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.0
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.05
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.1
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.15
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.2
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.25
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.3
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.35
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.4
+cifar100,finetuned,GPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9112837208871221,18.54,58.720000000000006,,,,1.45
+cifar100,finetuned,GPU,32,reference,always round 2,85.16,1.3136011494738171,,,,,,
+cifar100,finetuned,GPU,32,reference,round 1 only,78.88,0.31070849434758846,,,,,,
+cifar100,finetuned,GPU,32,reference,PABEE-style cascade,79.96,0.47092776645749945,,,,,,
+cifar100,finetuned,GPU+host,1,energy to match always-round-2,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,1.0828131122852942,0.0,61.260000000000005,"{""a"": -1.0, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,1.0915787219718383,
+cifar100,finetuned,GPU+host,1,energy to match always-round-2,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.18,1.0000681966564509,18.54,55.1,"{""a"": 0.02666666666666667, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,1.0083935460648559,
+cifar100,finetuned,GPU+host,1,energy to match always-round-2,agreement rule (pre-registered lead),85.02,0.9121596692235249,7.359999999999999,44.98,"{""a"": 0.1, ""b"": 0.52, ""answer_exit"": 12}",84.24000000000001,0.9252830787727365,
+cifar100,finetuned,GPU+host,1,energy to match always-round-2,"agreement rule, no exit-9 stop",85.08,0.9218446434960357,0.0,45.1,"{""a"": -1.0, ""b"": 0.52, ""answer_exit"": 12}",84.26,0.9324032188002817,
+cifar100,finetuned,GPU+host,1,energy to match always-round-2,agreement-first cascade (post-hoc),85.06,0.9584229186387702,20.62,51.160000000000004,"{""a"": 0.04, ""b"": 0.22, ""answer_exit"": 12}",84.24000000000001,0.9642968472541168,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.40,"ThinkingViT + depth exits (entropy, exit-9 stop)",77.68,0.3975612869006456,65.06,0.0,"{""a"": 0.2733333333333334, ""b"": 0.9066666666666667, ""answer_exit"": 12}",77.75999999999999,0.3998682607758385,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.40,agreement rule (pre-registered lead),76.6,0.39596947492676265,66.44,0.0,"{""a"": 1.58, ""b"": 2.58, ""answer_exit"": 12}",76.92,0.39982837254348563,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.40,agreement-first cascade (post-hoc),76.96,0.3973536592518783,65.24,0.0,"{""a"": 2.14, ""b"": 2.88, ""answer_exit"": 12}",77.25999999999999,0.3997591633272299,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.50,"native ThinkingViT (entropy, exit 12 + round 2)",79.38,0.4921305504534235,0.0,1.96,"{""a"": -1.0, ""b"": 0.7266666666666667, ""answer_exit"": 12}",79.66,0.49830632091439747,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.50,"ThinkingViT + depth exits (entropy, exit-9 stop)",79.96,0.49083203188572216,39.64,6.419999999999999,"{""a"": 0.11333333333333334, ""b"": 0.6066666666666667, ""answer_exit"": 12}",80.60000000000001,0.4971003040615011,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.50,agreement rule (pre-registered lead),80.38,0.49055110177719746,39.019999999999996,6.32,"{""a"": 0.54, ""b"": 2.04, ""answer_exit"": 12}",80.76,0.4991244125863169,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.50,"agreement rule, no exit-9 stop",79.38,0.4963141368947285,0.0,2.3800000000000003,"{""a"": -1.0, ""b"": 2.24, ""answer_exit"": 12}",79.74,0.4981071025124305,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.50,agreement-first cascade (post-hoc),79.86,0.4948655884434022,31.480000000000004,5.88,"{""a"": 0.1, ""b"": 2.58, ""answer_exit"": 12}",80.44,0.49640091645112877,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.60,"native ThinkingViT (entropy, exit 12 + round 2)",81.42,0.5937319354565446,0.0,12.16,"{""a"": -1.0, ""b"": 0.5066666666666667, ""answer_exit"": 12}",81.24,0.5983139587017834,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.60,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.12,0.5951472368147703,37.46,16.64,"{""a"": 0.1, ""b"": 0.44, ""answer_exit"": 12}",81.82000000000001,0.5987418000567722,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.60,agreement rule (pre-registered lead),81.96,0.5688439337501907,39.019999999999996,14.180000000000001,"{""a"": 0.54, ""b"": 1.72, ""answer_exit"": 12}",82.06,0.5963429927461662,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.60,"agreement rule, no exit-9 stop",81.2,0.5837710153581994,0.0,11.16,"{""a"": -1.0, ""b"": 1.84, ""answer_exit"": 12}",81.24,0.5951264642703129,
+cifar100,finetuned,GPU+host,1,accuracy at budget 0.60,agreement-first cascade (post-hoc),82.39999999999999,0.5871037085540789,31.480000000000004,15.14,"{""a"": 0.1, ""b"": 2.36, ""answer_exit"": 12}",82.54,0.5989983934640845,
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",79.38,0.4921305504534235,0.0,1.96,,,,0.5
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",80.2,0.5447242085726862,0.0,7.24,,,,0.55
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",81.42,0.5937319354565446,0.0,12.16,,,,0.6
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",82.34,0.6471224671836748,0.0,17.52,,,,0.65
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",83.17999999999999,0.6985208148911362,0.0,22.68,,,,0.7
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.1,0.7513136914123657,0.0,27.98,,,,0.75
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.58,0.8060987519532644,0.0,33.48,,,,0.8
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.78,0.8563017892489243,0.0,38.519999999999996,,,,0.85
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.82,0.8800087790829859,0.0,40.9,,,,0.9
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.94,0.9425633573005938,0.0,47.18,,,,0.95
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.1,0.9740398648113647,0.0,50.339999999999996,,,,1.0
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.16,1.031813201381767,0.0,56.14,,,,1.05
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,1.0828131122852942,0.0,61.260000000000005,,,,1.1
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1407856672576635,0.0,67.08,,,,1.15
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1407856672576635,0.0,67.08,,,,1.2
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1407856672576635,0.0,67.08,,,,1.25
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1407856672576635,0.0,67.08,,,,1.3
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1407856672576635,0.0,67.08,,,,1.35
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1407856672576635,0.0,67.08,,,,1.4
+cifar100,finetuned,GPU+host,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.1407856672576635,0.0,67.08,,,,1.45
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",77.68,0.3975612869006456,65.06,0.0,,,,0.4
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",79.2,0.4428203970116982,39.64,1.6,,,,0.45
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",79.96,0.49083203188572216,39.64,6.419999999999999,,,,0.5
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",81.16,0.540118530876456,40.78,11.5,,,,0.55
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.12,0.5951472368147703,37.46,16.64,,,,0.6
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.67999999999999,0.635190135610118,37.46,20.66,,,,0.65
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",83.67999999999999,0.6949744099356424,38.48,26.779999999999998,,,,0.7
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.34,0.7482218313036905,24.959999999999997,30.56,,,,0.75
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.6,0.799221742207218,24.959999999999997,35.68,,,,0.8
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.8,0.845873153534067,18.54,39.62,,,,0.85
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.84,0.8886708046903579,24.959999999999997,44.66,,,,0.9
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.08,0.9233691118991927,18.54,47.4,,,,0.95
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.14,0.9660018499201102,18.54,51.68000000000001,,,,1.0
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0361267274124604,18.54,58.720000000000006,,,,1.05
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0361267274124604,18.54,58.720000000000006,,,,1.1
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0361267274124604,18.54,58.720000000000006,,,,1.15
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0361267274124604,18.54,58.720000000000006,,,,1.2
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0361267274124604,18.54,58.720000000000006,,,,1.25
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0361267274124604,18.54,58.720000000000006,,,,1.3
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0361267274124604,18.54,58.720000000000006,,,,1.35
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0361267274124604,18.54,58.720000000000006,,,,1.4
+cifar100,finetuned,GPU+host,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,1.0361267274124604,18.54,58.720000000000006,,,,1.45
+cifar100,finetuned,GPU+host,1,reference,always round 2,85.16,1.4686991568951875,,,,,,
+cifar100,finetuned,GPU+host,1,reference,round 1 only,78.88,0.4726071470606668,,,,,,
+cifar100,finetuned,GPU+host,1,reference,PABEE-style cascade,79.96,0.5824914036894258,,,,,,
+cifar100,finetuned,GPU+host,32,energy to match always-round-2,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,0.9760184295933761,0.0,61.260000000000005,"{""a"": -1.0, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,0.9550888829949783,
+cifar100,finetuned,GPU+host,32,energy to match always-round-2,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.18,0.9021459439584479,18.54,55.1,"{""a"": 0.02666666666666667, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,0.876662377405054,
+cifar100,finetuned,GPU+host,32,energy to match always-round-2,agreement rule (pre-registered lead),85.02,0.8100198051998164,7.359999999999999,44.98,"{""a"": 0.1, ""b"": 0.52, ""answer_exit"": 12}",84.24000000000001,0.786480361564036,
+cifar100,finetuned,GPU+host,32,energy to match always-round-2,"agreement rule, no exit-9 stop",85.08,0.8166114116368471,0.0,45.1,"{""a"": -1.0, ""b"": 0.52, ""answer_exit"": 12}",84.26,0.7913627202185293,
+cifar100,finetuned,GPU+host,32,energy to match always-round-2,agreement-first cascade (post-hoc),85.06,0.861749100205797,20.62,51.160000000000004,"{""a"": 0.04, ""b"": 0.22, ""answer_exit"": 12}",84.24000000000001,0.8321025044875391,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.40,"native ThinkingViT (entropy, exit 12 + round 2)",80.32000000000001,0.41640067525257274,0.0,7.6,"{""a"": -1.0, ""b"": 0.5866666666666667, ""answer_exit"": 12}",80.67999999999999,0.39936253324562937,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.40,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.67999999999999,0.41861663869760396,40.78,10.36,"{""a"": 0.12000000000000001, ""b"": 0.5266666666666667, ""answer_exit"": 12}",81.02000000000001,0.39994790714951167,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.40,agreement rule (pre-registered lead),81.02000000000001,0.40971469070466937,39.019999999999996,9.48,"{""a"": 0.54, ""b"": 1.9000000000000001, ""answer_exit"": 12}",81.12,0.39853138474518107,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.40,"agreement rule, no exit-9 stop",80.47999999999999,0.4106952498211267,0.0,7.12,"{""a"": -1.0, ""b"": 2.0, ""answer_exit"": 12}",80.64,0.3948544286385181,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.40,agreement-first cascade (post-hoc),81.16,0.41872646088105914,36.02,10.059999999999999,"{""a"": 0.14, ""b"": 2.46, ""answer_exit"": 12}",81.16,0.39920404307183033,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.50,"native ThinkingViT (entropy, exit 12 + round 2)",82.34,0.5293835836327505,0.0,17.52,"{""a"": -1.0, ""b"": 0.44, ""answer_exit"": 12}",81.82000000000001,0.4979260930647432,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.50,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.66,0.5337316981489078,38.48,20.54,"{""a"": 0.10666666666666667, ""b"": 0.4, ""answer_exit"": 12}",82.48,0.49877431709128084,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.50,agreement rule (pre-registered lead),82.46,0.5075005898573,39.019999999999996,18.16,"{""a"": 0.54, ""b"": 1.6, ""answer_exit"": 12}",82.64,0.4970949445642949,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.50,"agreement rule, no exit-9 stop",82.12,0.5039912296066007,0.0,15.22,"{""a"": -1.0, ""b"": 1.7, ""answer_exit"": 12}",82.08,0.49321307461185426,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.50,agreement-first cascade (post-hoc),83.04,0.5205215569823339,31.480000000000004,18.84,"{""a"": 0.1, ""b"": 2.2800000000000002, ""answer_exit"": 12}",83.24000000000001,0.49893030986848425,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.60,"native ThinkingViT (entropy, exit 12 + round 2)",83.98,0.6332080237952145,0.0,27.200000000000003,"{""a"": -1.0, ""b"": 0.36000000000000004, ""answer_exit"": 12}",83.14,0.5911618928936347,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.60,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.16,0.6319763405856262,24.959999999999997,28.84,"{""a"": 0.04666666666666667, ""b"": 0.34, ""answer_exit"": 12}",83.52000000000001,0.5919189290076625,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.60,agreement rule (pre-registered lead),83.76,0.6178402831838589,32.48,28.02,"{""a"": 0.44, ""b"": 0.92, ""answer_exit"": 12}",83.7,0.5998147565509651,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.60,"agreement rule, no exit-9 stop",83.66,0.6212213161171716,0.0,26.06,"{""a"": -1.0, ""b"": 1.34, ""answer_exit"": 12}",83.62,0.5979240498043017,
+cifar100,finetuned,GPU+host,32,accuracy at budget 0.60,agreement-first cascade (post-hoc),83.72,0.6201597742287062,20.62,27.400000000000002,"{""a"": 0.04, ""b"": 0.64, ""answer_exit"": 12}",83.74000000000001,0.5991154618381992,
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",79.47999999999999,0.3527601619103812,0.0,2.5,,,,0.35
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",80.32000000000001,0.41640067525257274,0.0,7.6,,,,0.4
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",81.42,0.4695385984128125,0.0,12.16,,,,0.45
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",82.34,0.5293835836327505,0.0,17.52,,,,0.5
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",83.17999999999999,0.585259700064425,0.0,22.68,,,,0.55
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",83.98,0.6332080237952145,0.0,27.200000000000003,,,,0.6
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.58,0.6905361139441223,0.0,32.7,,,,0.65
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.76,0.7391899008431168,0.0,37.44,,,,0.7
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.82,0.7743446889429774,0.0,40.9,,,,0.75
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.94,0.8373994802421848,0.0,47.18,,,,0.8
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.1,0.8688247836374341,0.0,50.339999999999996,,,,0.85
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.16,0.9260155580295035,0.0,56.14,,,,0.9
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.16,0.9260155580295035,0.0,56.14,,,,0.95
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,0.9760184295933761,0.0,61.260000000000005,,,,1.0
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.03238062413609,0.0,67.08,,,,1.05
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.03238062413609,0.0,67.08,,,,1.1
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.03238062413609,0.0,67.08,,,,1.15
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.03238062413609,0.0,67.08,,,,1.2
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.03238062413609,0.0,67.08,,,,1.25
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.03238062413609,0.0,67.08,,,,1.3
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.03238062413609,0.0,67.08,,,,1.35
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.03238062413609,0.0,67.08,,,,1.4
+cifar100,finetuned,GPU+host,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.03238062413609,0.0,67.08,,,,1.45
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",73.38,0.2501233213559379,90.08,0.0,,,,0.25
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",78.94,0.29816267182910594,39.64,0.64,,,,0.3
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",79.9,0.3630820286783924,39.64,5.62,,,,0.35
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.67999999999999,0.41861663869760396,40.78,10.36,,,,0.4
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",81.94,0.4735466648633109,37.46,14.979999999999999,,,,0.45
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.66,0.5337316981489078,38.48,20.54,,,,0.5
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",83.56,0.5855295354763972,35.86,25.2,,,,0.55
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.16,0.6319763405856262,24.959999999999997,28.84,,,,0.6
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.46000000000001,0.6886593700832531,26.58,34.42,,,,0.65
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.8,0.7477372757529179,18.54,39.62,,,,0.7
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.8,0.7477372757529179,18.54,39.62,,,,0.75
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.08,0.8259454229069837,18.54,47.4,,,,0.8
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.14,0.8684428211027166,18.54,51.68000000000001,,,,0.85
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.0,0.9024985625996805,24.959999999999997,55.620000000000005,,,,0.9
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,0.95
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.0
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.05
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.1
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.15
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.2
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.25
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.3
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.35
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.4
+cifar100,finetuned,GPU+host,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9376211715950165,18.54,58.720000000000006,,,,1.45
+cifar100,finetuned,GPU+host,32,reference,always round 2,85.16,1.3432967312228699,,,,,,
+cifar100,finetuned,GPU+host,32,reference,round 1 only,78.88,0.3184934415395512,,,,,,
+cifar100,finetuned,GPU+host,32,reference,PABEE-style cascade,79.96,0.4884240269396251,,,,,,
+cifar100,finetuned,CPU,1,energy to match always-round-2,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,0.946109555753537,0.0,61.260000000000005,"{""a"": -1.0, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,0.9547228598777023,
+cifar100,finetuned,CPU,1,energy to match always-round-2,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.18,0.87015685847267,18.54,55.1,"{""a"": 0.02666666666666667, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,0.8780487442169429,
+cifar100,finetuned,CPU,1,energy to match always-round-2,agreement rule (pre-registered lead),85.02,0.7805469017590574,7.359999999999999,44.98,"{""a"": 0.1, ""b"": 0.52, ""answer_exit"": 12}",84.24000000000001,0.7930495088549608,
+cifar100,finetuned,CPU,1,energy to match always-round-2,"agreement rule, no exit-9 stop",85.08,0.7879379709279554,0.0,45.1,"{""a"": -1.0, ""b"": 0.52, ""answer_exit"": 12}",84.26,0.7983130872593364,
+cifar100,finetuned,CPU,1,energy to match always-round-2,agreement-first cascade (post-hoc),85.06,0.829835902041785,20.62,51.160000000000004,"{""a"": 0.04, ""b"": 0.22, ""answer_exit"": 12}",84.24000000000001,0.8352843043610403,
+cifar100,finetuned,CPU,1,accuracy at budget 0.40,"native ThinkingViT (entropy, exit 12 + round 2)",79.9,0.39427082107121736,0.0,4.88,"{""a"": -1.0, ""b"": 0.6466666666666667, ""answer_exit"": 12}",80.24,0.39759868857373576,
+cifar100,finetuned,CPU,1,accuracy at budget 0.40,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.22,0.3941475850379109,37.46,8.1,"{""a"": 0.1, ""b"": 0.5733333333333334, ""answer_exit"": 12}",80.74,0.3976662420291802,
+cifar100,finetuned,CPU,1,accuracy at budget 0.40,agreement rule (pre-registered lead),80.64,0.38871905629970077,39.019999999999996,7.68,"{""a"": 0.54, ""b"": 1.98, ""answer_exit"": 12}",80.86,0.3965741776688192,
+cifar100,finetuned,CPU,1,accuracy at budget 0.40,"agreement rule, no exit-9 stop",80.10000000000001,0.3950538487188687,0.0,4.96,"{""a"": -1.0, ""b"": 2.1, ""answer_exit"": 12}",80.34,0.39779444548564863,
+cifar100,finetuned,CPU,1,accuracy at budget 0.40,agreement-first cascade (post-hoc),80.24,0.39195550805128987,31.480000000000004,7.359999999999999,"{""a"": 0.1, ""b"": 2.54, ""answer_exit"": 12}",80.72,0.3937093719926067,
+cifar100,finetuned,CPU,1,accuracy at budget 0.50,"native ThinkingViT (entropy, exit 12 + round 2)",82.02000000000001,0.49606441526589845,0.0,15.28,"{""a"": -1.0, ""b"": 0.4666666666666667, ""answer_exit"": 12}",81.56,0.498021984385027,
+cifar100,finetuned,CPU,1,accuracy at budget 0.50,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.36,0.4967242068802434,37.46,18.58,"{""a"": 0.1, ""b"": 0.42000000000000004, ""answer_exit"": 12}",82.14,0.49867680857621,
+cifar100,finetuned,CPU,1,accuracy at budget 0.50,agreement rule (pre-registered lead),82.24000000000001,0.47367755606987694,39.019999999999996,16.36,"{""a"": 0.54, ""b"": 1.6600000000000001, ""answer_exit"": 12}",82.36,0.4956271750967204,
+cifar100,finetuned,CPU,1,accuracy at budget 0.50,"agreement rule, no exit-9 stop",81.84,0.4813826468724348,0.0,13.780000000000001,"{""a"": -1.0, ""b"": 1.74, ""answer_exit"": 12}",81.76,0.4999795535041554,
+cifar100,finetuned,CPU,1,accuracy at budget 0.50,agreement-first cascade (post-hoc),82.8,0.48650609650519566,31.480000000000004,17.02,"{""a"": 0.1, ""b"": 2.32, ""answer_exit"": 12}",82.92,0.4990265906017191,
+cifar100,finetuned,CPU,1,accuracy at budget 0.60,"native ThinkingViT (entropy, exit 12 + round 2)",83.82,0.6023604184345751,0.0,26.14,"{""a"": -1.0, ""b"": 0.3666666666666667, ""answer_exit"": 12}",83.1,0.5998155785797081,
+cifar100,finetuned,CPU,1,accuracy at budget 0.60,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.04,0.5981133754504355,24.959999999999997,27.860000000000003,"{""a"": 0.04666666666666667, ""b"": 0.3466666666666667, ""answer_exit"": 12}",83.39999999999999,0.5977496854177524,
+cifar100,finetuned,CPU,1,accuracy at budget 0.60,agreement rule (pre-registered lead),83.6,0.5844272882432416,17.06,25.779999999999998,"{""a"": 0.24, ""b"": 1.34, ""answer_exit"": 12}",83.58,0.5996883791065452,
+cifar100,finetuned,CPU,1,accuracy at budget 0.60,"agreement rule, no exit-9 stop",83.52000000000001,0.5880701638649372,0.0,24.68,"{""a"": -1.0, ""b"": 1.42, ""answer_exit"": 12}",83.39999999999999,0.5982495232844053,
+cifar100,finetuned,CPU,1,accuracy at budget 0.60,agreement-first cascade (post-hoc),83.42,0.5818397126067528,31.480000000000004,26.76,"{""a"": 0.1, ""b"": 0.64, ""answer_exit"": 12}",83.6,0.5998414002368361,
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",78.94,0.34807218985978516,0.0,0.16,,,,0.35
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",79.9,0.39427082107121736,0.0,4.88,,,,0.4
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",80.88,0.44575488890429643,0.0,10.14,,,,0.45
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",82.02000000000001,0.49606441526589845,0.0,15.28,,,,0.5
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",82.94,0.5545957319278401,0.0,21.26,,,,0.55
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",83.82,0.6023604184345751,0.0,26.14,,,,0.6
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.32,0.6377924194908006,0.0,29.759999999999998,,,,0.65
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.7,0.7023922004220405,0.0,36.36,,,,0.7
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.82,0.7468290194262572,0.0,40.9,,,,0.75
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.82,0.7468290194262572,0.0,40.9,,,,0.8
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.1,0.8392262818491217,0.0,50.339999999999996,,,,0.85
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.1,0.8392262818491217,0.0,50.339999999999996,,,,0.9
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.16,0.8959957863038475,0.0,56.14,,,,0.95
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,0.946109555753537,0.0,61.260000000000005,,,,1.0
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0030748171201758,0.0,67.08,,,,1.05
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0030748171201758,0.0,67.08,,,,1.1
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0030748171201758,0.0,67.08,,,,1.15
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0030748171201758,0.0,67.08,,,,1.2
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0030748171201758,0.0,67.08,,,,1.25
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0030748171201758,0.0,67.08,,,,1.3
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0030748171201758,0.0,67.08,,,,1.35
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0030748171201758,0.0,67.08,,,,1.4
+cifar100,finetuned,CPU,1,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0030748171201758,0.0,67.08,,,,1.45
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",78.14,0.29716244596620445,58.42,0.0,,,,0.3
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",79.54,0.3426317163644417,43.059999999999995,3.32,,,,0.35
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.22,0.3941475850379109,37.46,8.1,,,,0.4
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",81.47999999999999,0.44204443066417587,40.78,13.28,,,,0.45
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.36,0.4967242068802434,37.46,18.58,,,,0.5
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",83.36,0.548580909218415,35.86,23.74,,,,0.55
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.04,0.5981133754504355,24.959999999999997,27.860000000000003,,,,0.6
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.44,0.6472483603405604,24.959999999999997,32.879999999999995,,,,0.65
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.68,0.7042136217071993,24.959999999999997,38.7,,,,0.7
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.8,0.7186410086521253,18.54,39.62,,,,0.75
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.08,0.7947904473862234,18.54,47.4,,,,0.8
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.14,0.836682426535573,18.54,51.68000000000001,,,,0.85
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.0,0.8698239691854691,24.959999999999997,55.620000000000005,,,,0.9
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,0.95
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.0
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.05
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.1
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.15
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.2
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.25
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.3
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.35
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.4
+cifar100,finetuned,CPU,1,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9055888595288956,18.54,58.720000000000006,,,,1.45
+cifar100,finetuned,CPU,1,reference,always round 2,85.16,1.3252906941287244,,,,,,
+cifar100,finetuned,CPU,1,reference,round 1 only,78.88,0.34650613456448237,,,,,,
+cifar100,finetuned,CPU,1,reference,PABEE-style cascade,79.96,0.4710124707454339,,,,,,
+cifar100,finetuned,CPU,32,energy to match always-round-2,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,1.0054989332607494,0.0,61.260000000000005,"{""a"": -1.0, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,0.9923390790956972,
+cifar100,finetuned,CPU,32,energy to match always-round-2,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.18,0.9298988569931603,18.54,55.1,"{""a"": 0.02666666666666667, ""b"": 0.18666666666666668, ""answer_exit"": 12}",84.24000000000001,0.9133726767079775,
+cifar100,finetuned,CPU,32,energy to match always-round-2,agreement rule (pre-registered lead),85.02,0.8413107532648201,7.359999999999999,44.98,"{""a"": 0.1, ""b"": 0.52, ""answer_exit"": 12}",84.24000000000001,0.8274843450482086,
+cifar100,finetuned,CPU,32,energy to match always-round-2,"agreement rule, no exit-9 stop",85.08,0.8489460486530473,0.0,45.1,"{""a"": -1.0, ""b"": 0.52, ""answer_exit"": 12}",84.26,0.8331610020462212,
+cifar100,finetuned,CPU,32,energy to match always-round-2,agreement-first cascade (post-hoc),85.06,0.8898969648791153,20.62,51.160000000000004,"{""a"": 0.04, ""b"": 0.22, ""answer_exit"": 12}",84.24000000000001,0.8697468402506371,
+cifar100,finetuned,CPU,32,accuracy at budget 0.40,"native ThinkingViT (entropy, exit 12 + round 2)",79.38,0.3979023892609101,0.0,1.96,"{""a"": -1.0, ""b"": 0.7266666666666667, ""answer_exit"": 12}",79.66,0.3990570847861357,
+cifar100,finetuned,CPU,32,accuracy at budget 0.40,"ThinkingViT + depth exits (entropy, exit-9 stop)",79.9,0.4060165722310888,39.64,5.62,"{""a"": 0.11333333333333334, ""b"": 0.6266666666666667, ""answer_exit"": 12}",80.5,0.3975486166023818,
+cifar100,finetuned,CPU,32,accuracy at budget 0.40,agreement rule (pre-registered lead),80.17999999999999,0.40399354949969285,39.019999999999996,5.4,"{""a"": 0.54, ""b"": 2.08, ""answer_exit"": 12}",80.64,0.39900880232874497,
+cifar100,finetuned,CPU,32,accuracy at budget 0.40,"agreement rule, no exit-9 stop",79.38,0.40300805867573086,0.0,2.3800000000000003,"{""a"": -1.0, ""b"": 2.24, ""answer_exit"": 12}",79.74,0.3988578631627947,
+cifar100,finetuned,CPU,32,accuracy at budget 0.40,agreement-first cascade (post-hoc),79.75999999999999,0.4091301997712203,31.480000000000004,5.26,"{""a"": 0.1, ""b"": 2.6, ""answer_exit"": 12}",80.36,0.39853639919663547,
+cifar100,finetuned,CPU,32,accuracy at budget 0.50,"native ThinkingViT (entropy, exit 12 + round 2)",81.42,0.5135453002287561,0.0,12.16,"{""a"": -1.0, ""b"": 0.5066666666666667, ""answer_exit"": 12}",81.24,0.4990663397033284,
+cifar100,finetuned,CPU,32,accuracy at budget 0.50,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.02000000000001,0.5169896532087414,37.46,15.58,"{""a"": 0.1, ""b"": 0.45333333333333337, ""answer_exit"": 12}",81.69999999999999,0.4992408537152677,
+cifar100,finetuned,CPU,32,accuracy at budget 0.50,agreement rule (pre-registered lead),81.82000000000001,0.4936738477137211,39.019999999999996,13.52,"{""a"": 0.54, ""b"": 1.74, ""answer_exit"": 12}",81.84,0.49742428425920954,
+cifar100,finetuned,CPU,32,accuracy at budget 0.50,"agreement rule, no exit-9 stop",81.2,0.5027088694797825,0.0,11.16,"{""a"": -1.0, ""b"": 1.84, ""answer_exit"": 12}",81.24,0.4958787937298721,
+cifar100,finetuned,CPU,32,accuracy at budget 0.50,agreement-first cascade (post-hoc),82.36,0.5092948730563855,36.02,14.74,"{""a"": 0.14, ""b"": 2.36, ""answer_exit"": 12}",82.34,0.49956580078340485,
+cifar100,finetuned,CPU,32,accuracy at budget 0.60,"native ThinkingViT (entropy, exit 12 + round 2)",83.17999999999999,0.6242173052823465,0.0,22.68,"{""a"": -1.0, ""b"": 0.39333333333333337, ""answer_exit"": 12}",82.62,0.5958880486470647,
+cifar100,finetuned,CPU,32,accuracy at budget 0.60,"ThinkingViT + depth exits (entropy, exit-9 stop)",83.54,0.6214475730441871,37.46,25.64,"{""a"": 0.1, ""b"": 0.35333333333333333, ""answer_exit"": 12}",83.1,0.5976563356457322,
+cifar100,finetuned,CPU,32,accuracy at budget 0.60,agreement rule (pre-registered lead),83.16,0.6039274361388952,39.019999999999996,24.060000000000002,"{""a"": 0.54, ""b"": 1.28, ""answer_exit"": 12}",83.22,0.5976327607997433,
+cifar100,finetuned,CPU,32,accuracy at budget 0.60,"agreement rule, no exit-9 stop",82.98,0.6102062084327475,0.0,21.32,"{""a"": -1.0, ""b"": 1.54, ""answer_exit"": 12}",82.96,0.5988763729971801,
+cifar100,finetuned,CPU,32,accuracy at budget 0.60,agreement-first cascade (post-hoc),83.54,0.6054388178328286,14.56,22.1,"{""a"": 0.02, ""b"": 2.22, ""answer_exit"": 12}",83.48,0.5886855715597128,
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",79.38,0.3979023892609101,0.0,1.96,,,,0.4
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",80.16,0.4569385769304159,0.0,7.02,,,,0.45
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",81.42,0.5135453002287561,0.0,12.16,,,,0.5
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",82.34,0.5705722738508378,0.0,17.52,,,,0.55
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",83.17999999999999,0.6242173052823465,0.0,22.68,,,,0.6
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.1,0.6783995969148091,0.0,27.98,,,,0.65
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.58,0.7338651488031164,0.0,33.48,,,,0.7
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.78,0.7840798651251607,0.0,38.519999999999996,,,,0.75
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.82,0.8076369769119341,0.0,40.9,,,,0.8
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",84.94,0.8692972719183762,0.0,47.18,,,,0.85
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.1,0.9000993247050879,0.0,50.339999999999996,,,,0.9
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.16,0.9562717328986997,0.0,56.14,,,,0.95
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.2,1.0054989332607494,0.0,61.260000000000005,,,,1.0
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0611002299524008,0.0,67.08,,,,1.05
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0611002299524008,0.0,67.08,,,,1.1
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0611002299524008,0.0,67.08,,,,1.15
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0611002299524008,0.0,67.08,,,,1.2
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0611002299524008,0.0,67.08,,,,1.25
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0611002299524008,0.0,67.08,,,,1.3
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0611002299524008,0.0,67.08,,,,1.35
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0611002299524008,0.0,67.08,,,,1.4
+cifar100,finetuned,CPU,32,front,"native ThinkingViT (entropy, exit 12 + round 2)",85.14,1.0611002299524008,0.0,67.08,,,,1.45
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",74.83999999999999,0.2983938718327806,82.96,0.0,,,,0.3
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",78.94,0.3464854538250309,39.64,0.64,,,,0.35
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",79.9,0.4060165722310888,39.64,5.62,,,,0.4
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",80.7,0.4612467275449937,38.48,10.48,,,,0.45
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.02000000000001,0.5169896532087414,37.46,15.58,,,,0.5
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",82.67999999999999,0.5702111552608068,37.46,20.66,,,,0.55
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",83.54,0.6214475730441871,37.46,25.64,,,,0.6
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.28,0.6756514986828839,18.54,29.32,,,,0.65
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.52,0.7291996513544217,26.58,35.36,,,,0.7
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.8,0.778664298679714,18.54,39.62,,,,0.75
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",84.84,0.8226207176365857,24.959999999999997,44.66,,,,0.8
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.08,0.8551208431082928,18.54,47.4,,,,0.85
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.14,0.8967911199584107,18.54,51.68000000000001,,,,0.9
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.0,0.9292448137976455,24.959999999999997,55.620000000000005,,,,0.95
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.0
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.05
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.1
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.15
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.2
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.25
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.3
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.35
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.4
+cifar100,finetuned,CPU,32,front,"ThinkingViT + depth exits (entropy, exit-9 stop)",85.11999999999999,0.9647944786806995,18.54,58.720000000000006,,,,1.45
+cifar100,finetuned,CPU,32,reference,always round 2,85.16,1.3696853495122172,,,,,,
+cifar100,finetuned,CPU,32,reference,round 1 only,78.88,0.3734075850260014,,,,,,
+cifar100,finetuned,CPU,32,reference,PABEE-style cascade,79.96,0.5213140226576718,,,,,,

@@ -1,0 +1,5 @@
+22:22:13 cifar100 50256/60000 images, 3s
+22:23:07 cifar100 55376/60000 images, 57s
+22:23:59 cifar100 native-head top-1: w3@6:1.30 w3@9:2.89 w3@12:79.00 w6r@6:5.96 w6r@9:18.83 w6r@12:84.70
+22:23:59 cifar100 saved <repo>\outputs\scratch\lattice\feats2_cifar100_ft.npz in 110s
+22:23:59 EXTRACT2 DONE

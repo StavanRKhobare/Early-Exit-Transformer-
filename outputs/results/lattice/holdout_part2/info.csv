@@ -1,0 +1,2 @@
+ds,setting,n_cal,n_holdout,acc_exit9,acc_exit12,acc_round2,fixes,breaks,cal_round2_acc
+cifar100,finetuned,5000,5000,70.76,78.88,85.16,445,131,84.24000000000001

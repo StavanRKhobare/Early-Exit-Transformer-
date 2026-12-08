@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-08T21:07:31",
+ "updated": "2026-12-08T22:26:20",
  "os": "Windows-11-10.0.26300-SP0",
  "python": "3.12.16",
  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 610.74",
  "cifar100_finetune": "run",
  "parts_done": [
-  "holdout_part1"
+  "holdout_part1",
+  "holdout_part2",
+  "holdout"
  ]
 }

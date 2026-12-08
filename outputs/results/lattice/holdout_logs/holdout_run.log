@@ -7,3 +7,10 @@ woof frozen
 flowers finetuned
 dtd finetuned
 done 204 primary tests 124 secondary Holm tests
+
+===== 2026-12-08T22:24:01  <repo>\.venv\Scripts\python.exe -u scripts\lattice\holdout.py
+cifar100 finetuned
+done 34 primary tests 0 secondary Holm tests
+
+===== 2026-12-08T22:26:05  <repo>\.venv\Scripts\python.exe -u scripts\lattice\holdout_merge.py holdout holdout_part1 holdout_part2
+merged ['holdout_part1', 'holdout_part2'] -> holdout: 7 settings, 238 primary tests, 124 secondary Holm tests
