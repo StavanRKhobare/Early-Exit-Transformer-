@@ -10,3 +10,6 @@ external/
 logs/
 holdout_results.zip
 holdout_bundle.zip
+deliverables/
+/Hojjat_ThinkingViT_*.pdf
+/Legal Case Information Retrieval*.docx
